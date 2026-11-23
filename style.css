@@ -19,7 +19,7 @@
 }
 .card:hover{
     transform: translate(3px, -4px);
-    box-shadow: -3px 3px 50px rgb(52, 58, 93);
+    box-shadow: -3px 3px 100px rgb(25, 56, 234);
 }
 .card .img img{
     width: 100%;
